@@ -13,7 +13,7 @@ public class PracticaJUnit {
          */
 
         Circulo circulo1 = new Circulo();
-        circulo1.setRadio(10);
+        circulo1.setRadio(5);
         circulo1.mostrarNombre();
         System.out.println("\tArea --> " + circulo1.calcularArea());
         System.out.println("\tLongitud --> " + circulo1.calcularPerimetro());
