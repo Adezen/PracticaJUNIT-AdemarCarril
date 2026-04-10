@@ -1,2 +1,18 @@
+<<<<<<< HEAD
 /nbproject/
 /target/
+=======
+# Carpeta de compilación
+target/
+
+# Archivos compilados
+*.class
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+>>>>>>> 3b6cd7eb3dd7492ba188fd5e6139132ca1336c02
